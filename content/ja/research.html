@@ -18,6 +18,46 @@ nav_active: "research"
 
   <!-- Main Content -->
   <main>
+    <!-- Open Dataset -->
+    <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
+      <div class="container container--narrow">
+        <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-sm);">
+          <span class="section-header__label">オープンデータ</span>
+          <h2 class="section-header__title">NHP オープン<span class="text-gradient">データセット</span></h2>
+          <p class="section-header__desc section-header__desc--wide" style="margin: 0;"><strong style="color: var(--accent-primary);">見えないサーバー。見える攻撃。オープンなデータ。</strong> OpenNHP で保護されたサーバーが観測したもの、つまり黙って破棄したすべての不要なスキャンとプローブを公開しています。誰もが私たちの主張を検証でき、研究者は実際のインターネット偵察を研究できます。</p>
+        </div>
+
+        <div class="hero__stats" style="justify-content: center; gap: var(--spacing-lg); margin: var(--spacing-md) 0 var(--spacing-md); animation: none;">
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-attacks>6.1M+</span>
+            <span class="hero__stat-label"><span class="live-dot" aria-hidden="true"></span>遮断した攻撃パケット</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="ips">90,000+</span>
+            <span class="hero__stat-label">送信元 IP</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="regions">180+</span>
+            <span class="hero__stat-label">地域</span>
+          </a>
+        </div>
+
+        <div class="grid grid-2" style="gap: var(--spacing-sm);">
+          <a href="https://github.com/OpenNHP/nhp-dataset" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">🗂️ GitHub の NHP Dataset</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">NHP で保護されたインフラが破棄した不要なトラフィックのオープン研究データセット。スキーマ、手法、プライバシーポリシーを文書化しています。ベンダー中立で、どの NHP 実装でも参加できます。</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">CC BY 4.0 · データファイルは毎月追加</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">リポジトリを見る →</span></div>
+          </a>
+          <a href="https://stats.opennhp.org/" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">📊 ライブ統計ダッシュボード</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">NHP サーバーとアクセスコントローラーの日次集計：破棄パケット数、ユニーク送信元、主な攻撃カテゴリ、ピーク時間帯。日別の詳細ページ付き。</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">毎日更新 · 詳細ページの IP は一部省略</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">stats.opennhp.org を開く →</span></div>
+          </a>
+        </div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin: var(--spacing-sm) 0 0 0;">破棄されたパケットが必ずしも攻撃とは限らず、送信元 IP は攻撃者の身元ではありません。分析の前にデータセットの責任ある利用ガイドラインをお読みください。</p>
+      </div>
+    </section>
+
     <!-- Published Papers -->
     <section class="section">
       <div class="container container--narrow">

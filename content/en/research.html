@@ -18,6 +18,46 @@ nav_active: "research"
 
   <!-- Main Content -->
   <main>
+    <!-- Open Dataset -->
+    <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
+      <div class="container container--narrow">
+        <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-sm);">
+          <span class="section-header__label">Open Data</span>
+          <h2 class="section-header__title">NHP Open <span class="text-gradient">Dataset</span></h2>
+          <p class="section-header__desc section-header__desc--wide" style="margin: 0;"><strong style="color: var(--accent-primary);">Invisible servers. Visible attacks. Open data.</strong> We publish what our OpenNHP-protected servers see: every unsolicited scan and probe they silently drop. Anyone can check our claims, and researchers can study real-world Internet reconnaissance.</p>
+        </div>
+
+        <div class="hero__stats" style="justify-content: center; gap: var(--spacing-lg); margin: var(--spacing-md) 0 var(--spacing-md); animation: none;">
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-attacks>6.1M+</span>
+            <span class="hero__stat-label"><span class="live-dot" aria-hidden="true"></span>attack packets blocked</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="ips">90,000+</span>
+            <span class="hero__stat-label">source IPs</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="regions">180+</span>
+            <span class="hero__stat-label">regions</span>
+          </a>
+        </div>
+
+        <div class="grid grid-2" style="gap: var(--spacing-sm);">
+          <a href="https://github.com/OpenNHP/nhp-dataset" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">🗂️ NHP Dataset on GitHub</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">An open research dataset of unsolicited traffic dropped by NHP-protected infrastructure, with a documented schema, methodology and privacy policy. Vendor-neutral: any NHP implementation can contribute.</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">CC BY 4.0 · data files being added monthly</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">View the repository →</span></div>
+          </a>
+          <a href="https://stats.opennhp.org/" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">📊 Live Statistics Dashboard</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">Daily totals for the NHP server and access controller: dropped packets, unique sources, top attack categories and peak hours, with per-day detail pages.</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">Updated daily · IPs truncated on detail pages</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">Open stats.opennhp.org →</span></div>
+          </a>
+        </div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin: var(--spacing-sm) 0 0 0;">A dropped packet is not necessarily an attack, and a source IP is not an attacker identity. Please read the dataset's responsible-use guidelines before analysis.</p>
+      </div>
+    </section>
+
     <!-- Published Papers -->
     <section class="section">
       <div class="container container--narrow">

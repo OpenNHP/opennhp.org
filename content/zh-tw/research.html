@@ -18,6 +18,46 @@ nav_active: "research"
 
   <!-- Main Content -->
   <main>
+    <!-- Open Dataset -->
+    <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
+      <div class="container container--narrow">
+        <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-sm);">
+          <span class="section-header__label">開放資料</span>
+          <h2 class="section-header__title">NHP 開放<span class="text-gradient">資料集</span></h2>
+          <p class="section-header__desc section-header__desc--wide" style="margin: 0;"><strong style="color: var(--accent-primary);">看不見的伺服器，看得見的攻擊，開放的資料。</strong> 我們公開受 OpenNHP 保護的伺服器所觀測到的一切：每一次被靜默丟棄的未經請求的掃描和探測。任何人都能核實我們的說法，研究人員也能研究真實世界的網際網路偵察行為。</p>
+        </div>
+
+        <div class="hero__stats" style="justify-content: center; gap: var(--spacing-lg); margin: var(--spacing-md) 0 var(--spacing-md); animation: none;">
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-attacks>6.1M+</span>
+            <span class="hero__stat-label"><span class="live-dot" aria-hidden="true"></span>攔截的攻擊封包</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="ips">90,000+</span>
+            <span class="hero__stat-label">來源 IP</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="regions">180+</span>
+            <span class="hero__stat-label">地區</span>
+          </a>
+        </div>
+
+        <div class="grid grid-2" style="gap: var(--spacing-sm);">
+          <a href="https://github.com/OpenNHP/nhp-dataset" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">🗂️ GitHub 上的 NHP Dataset</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">一個開放的研究資料集，記錄被 NHP 保護的基礎設施丟棄的未經請求流量，附有成文的資料結構、方法論和隱私政策。廠商中立：任何 NHP 實作都可以貢獻資料。</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">CC BY 4.0 · 資料檔每月新增</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">查看程式碼儲存庫 →</span></div>
+          </a>
+          <a href="https://stats.opennhp.org/" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">📊 即時統計面板</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">NHP 伺服器和存取控制器的每日彙總：丟棄封包數、獨立來源、主要攻擊類別和尖峰時段，並附每日詳情頁。</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">每日更新 · 詳情頁中 IP 已截斷</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">開啟 stats.opennhp.org →</span></div>
+          </a>
+        </div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin: var(--spacing-sm) 0 0 0;">被丟棄的封包不一定是攻擊，來源 IP 也不代表攻擊者身分。分析前請閱讀資料集的負責任使用準則。</p>
+      </div>
+    </section>
+
     <!-- Published Papers -->
     <section class="section">
       <div class="container container--narrow">

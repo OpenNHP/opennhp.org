@@ -18,6 +18,46 @@ nav_active: "research"
 
   <!-- Main Content -->
   <main>
+    <!-- Open Dataset -->
+    <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
+      <div class="container container--narrow">
+        <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-sm);">
+          <span class="section-header__label">Données ouvertes</span>
+          <h2 class="section-header__title"><span class="text-gradient">Dataset</span> ouvert NHP</h2>
+          <p class="section-header__desc section-header__desc--wide" style="margin: 0;"><strong style="color: var(--accent-primary);">Serveurs invisibles. Attaques visibles. Données ouvertes.</strong> Nous publions ce que voient nos serveurs protégés par OpenNHP : chaque scan et chaque sonde non sollicités qu'ils rejettent en silence. Chacun peut vérifier nos affirmations, et les chercheurs peuvent étudier la reconnaissance réelle sur Internet.</p>
+        </div>
+
+        <div class="hero__stats" style="justify-content: center; gap: var(--spacing-lg); margin: var(--spacing-md) 0 var(--spacing-md); animation: none;">
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-attacks>6.1M+</span>
+            <span class="hero__stat-label"><span class="live-dot" aria-hidden="true"></span>paquets d'attaque bloqués</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="ips">90,000+</span>
+            <span class="hero__stat-label">IP sources</span>
+          </a>
+          <a class="hero__stat hero__stat--live" href="https://stats.opennhp.org/" target="_blank" rel="noopener">
+            <span class="hero__stat-value" style="color: #a78bfa;" data-live-stat="regions">180+</span>
+            <span class="hero__stat-label">régions</span>
+          </a>
+        </div>
+
+        <div class="grid grid-2" style="gap: var(--spacing-sm);">
+          <a href="https://github.com/OpenNHP/nhp-dataset" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">🗂️ NHP Dataset sur GitHub</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">Un jeu de données de recherche ouvert sur le trafic non sollicité rejeté par une infrastructure protégée par NHP, avec un schéma, une méthodologie et une politique de confidentialité documentés. Neutre vis-à-vis des fournisseurs : toute implémentation de NHP peut contribuer.</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">CC BY 4.0 · fichiers de données ajoutés chaque mois</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">Voir le dépôt →</span></div>
+          </a>
+          <a href="https://stats.opennhp.org/" target="_blank" rel="noopener" class="card" style="display: block; padding: var(--spacing-md); text-decoration: none; color: inherit;">
+            <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem; color: var(--text-primary);">📊 Tableau de bord en direct</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.55; margin: 0 0 0.5rem 0;">Totaux quotidiens du serveur NHP et du contrôleur d'accès : paquets rejetés, sources uniques, principales catégories d'attaque et heures de pointe, avec des pages de détail par jour.</p>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; flex-wrap: wrap;"><span style="color: var(--text-muted); font-size: 0.78rem;">Mis à jour chaque jour · IP tronquées sur les pages de détail</span><span class="card__link" style="font-size: 0.88rem; margin-top: 0;">Ouvrir stats.opennhp.org →</span></div>
+          </a>
+        </div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin: var(--spacing-sm) 0 0 0;">Un paquet rejeté n'est pas forcément une attaque, et une IP source n'identifie pas un attaquant. Lisez les règles d'usage responsable du dataset avant toute analyse.</p>
+      </div>
+    </section>
+
     <!-- Published Papers -->
     <section class="section">
       <div class="container container--narrow">

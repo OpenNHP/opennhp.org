@@ -1,0 +1,203 @@
+---
+title: "Announcing the OpenNHP Academic Research Working Group (ARWG) - OpenNHP Blog"
+description: "OpenNHP launches an open academic research initiative and invites researchers worldwide to advance Zero Trust security, cryptographic access control, and post-quantum network hiding."
+date: 2026-12-26
+og:
+  title: "Announcing the OpenNHP Academic Research Working Group (ARWG)"
+  description: "OpenNHP launches an open academic research initiative and invites researchers worldwide to advance Zero Trust security, cryptographic access control, and post-quantum network hiding."
+  type: "article"
+extra_css: |
+    .blog-article {
+        max-width: 740px;
+        margin: 0 auto;
+      }
+
+      .blog-meta {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        margin-bottom: var(--spacing-xl);
+        flex-wrap: wrap;
+      }
+
+      .blog-meta__author {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+      }
+
+      .blog-meta__author-avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--accent-primary), #00b8ff);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: #0a0e17;
+        flex-shrink: 0;
+      }
+
+      .blog-meta__date {
+        color: var(--text-muted);
+        font-size: 0.875rem;
+      }
+
+      .blog-meta__tag {
+        background: rgba(0, 255, 157, 0.1);
+        border: 1px solid rgba(0, 255, 157, 0.25);
+        color: var(--accent-primary);
+        padding: 0.2rem 0.65rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+
+      .blog-divider {
+        border: none;
+        border-top: 1px solid var(--border-subtle);
+        margin: var(--spacing-xl) 0;
+      }
+
+      .blog-body p {
+        color: var(--text-secondary);
+        line-height: 1.8;
+        margin-bottom: var(--spacing-md);
+      }
+
+      .blog-body a {
+        color: var(--accent-primary);
+        text-decoration: none;
+      }
+
+      .blog-body a:hover {
+        text-decoration: underline;
+      }
+
+      .blog-body ul, .blog-body ol {
+        color: var(--text-secondary);
+        line-height: 1.8;
+        margin-bottom: var(--spacing-md);
+        padding-left: 1.5rem;
+      }
+
+      .blog-body li {
+        margin-bottom: 0.4rem;
+      }
+
+      .blog-footer {
+        border-top: 1px solid var(--border-subtle);
+        padding-top: var(--spacing-xl);
+        margin-top: var(--spacing-xl);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: var(--spacing-md);
+      }
+
+      .blog-footer__back {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        color: var(--accent-primary);
+        font-size: 0.9rem;
+        text-decoration: none;
+      }
+
+      .blog-footer__back:hover {
+        text-decoration: underline;
+      }
+
+      .blog-footer__share {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--text-muted);
+        font-size: 0.85rem;
+      }
+
+      .share-link {
+        color: var(--text-secondary);
+        text-decoration: none;
+        transition: color var(--transition-base);
+      }
+
+      .share-link:hover {
+        color: var(--accent-primary);
+      }
+
+      .blog-section {
+        margin-bottom: var(--spacing-xl);
+      }
+
+      .blog-body h2 {
+        font-size: 1.35rem;
+        margin: var(--spacing-xl) 0 var(--spacing-sm);
+        color: var(--text-primary);
+      }
+---
+<header class="page-header">
+  <div class="container">
+    <span class="page-header__label">Blog · Research Announcement</span>
+    <h1 class="page-header__title" style="font-size: clamp(1.75rem, 4vw, 2.75rem); max-width: 860px; margin-left: auto; margin-right: auto;">Announcing the OpenNHP Academic Research Working Group (ARWG)</h1>
+    <p class="page-header__desc">Advancing the science of Zero Trust security through open, collaborative, and reproducible research.</p>
+  </div>
+</header>
+<main>
+  <section class="section">
+    <div class="container">
+      <article class="blog-article">
+        <div class="blog-meta">
+          <div class="blog-meta__author">
+            <div class="blog-meta__author-avatar">NHP</div>
+            <span>The OpenNHP Team</span>
+          </div>
+          <time class="blog-meta__date" datetime="2026-12-26">December 26, 2026</time>
+          <span class="blog-meta__tag">Academic Research</span>
+          <span class="blog-meta__tag">ARWG</span>
+        </div>
+        <div class="blog-body">
+          <p>Today, the OpenNHP Project announces the launch of the <strong>Academic Research Working Group (ARWG)</strong>, an open community initiative bringing together university faculty, graduate students, industry researchers, and independent researchers to advance the scientific foundations of Zero Trust security.</p>
+          <p>OpenNHP began with a fundamental question: can cryptographic authentication and authorization take place before a protected network resource becomes reachable? As AI accelerates vulnerability discovery and exploitation, and quantum computing challenges existing public-key cryptography, rigorous investigation of this question is increasingly important.</p>
+          <p>The ARWG builds on an existing body of NHP-related research and the open-source OpenNHP implementation. Its purpose is not to confirm a predetermined conclusion, but to test security claims, identify limitations, and develop approaches that can be independently evaluated and reproduced.</p>
+          <h2>Research agenda</h2>
+          <ul>
+          <li><strong>Post-quantum cryptography:</strong> investigate hybrid and post-quantum migration of NHP while preserving authenticated, policy-authorized admission.</li>
+          <li><strong>Cryptographic access control:</strong> study authorization, revocation, group access, and Zero Trust architectures grounded in cryptographic mechanisms.</li>
+          <li><strong>Formal verification:</strong> analyze protocol properties, assumptions, threat models, and security limitations.</li>
+          <li><strong>Empirical security:</strong> measure network exposure, examine real-world unsolicited traffic, and evaluate security and performance against appropriate baselines.</li>
+          <li><strong>AI-era security:</strong> investigate the protection of AI-generated software, AI agents, and rapidly deployed network infrastructure.</li>
+          </ul>
+          <h2>An initial research proposal: Post-Quantum Network Hiding</h2>
+          <p>The first proposal available for community review is <a href="https://github.com/OpenNHP/research/blob/main/projects/pqc/RESEARCH_PROPOSAL.md"><strong>Post-Quantum Network Hiding: Design, Security Analysis, and Experimental Evaluation</strong></a>.</p>
+          <p>It asks how NHP can migrate from classical public-key mechanisms to hybrid and post-quantum cryptography while preserving pre-admission access control. The proposed work combines protocol design, formal security analysis, and reproducible benchmarks, comparing authentication, authorization binding, metadata exposure, and performance trade-offs. No security or performance outcome is assumed in advance.</p>
+          <h2>Open research infrastructure</h2>
+          <p>To support collaboration, we have established a dedicated public <a href="https://github.com/OpenNHP/research">research repository</a> for research proposals, governance, publication records, and experimental artifacts. Researchers can also work with the independent <a href="https://github.com/OpenNHP/nhp-dataset">NHP Dataset</a> and the <a href="https://stats.opennhp.org/">live measurement dashboard</a>, subject to the dataset's responsible-use guidelines.</p>
+          <p>The <a href="https://github.com/OpenNHP/research/tree/main/papers">publication index</a> already records foundational and related NHP research published in journals including <em>Scientific Reports</em>, <em>Computers, Materials &amp; Continua</em>, <em>Electronics</em>, and <em>Applied Sciences</em>. These earlier papers retain their original authorship and attribution; future ARWG publications will be recorded separately.</p>
+          <h2>How to participate</h2>
+          <ol>
+          <li>Explore the <a href="https://github.com/OpenNHP/research/tree/main/projects">research agenda</a> and proposed projects.</li>
+          <li>Review the <a href="https://github.com/OpenNHP/research/blob/main/CHARTER.md">draft charter</a> and <a href="https://github.com/OpenNHP/research/blob/main/CONTRIBUTING.md">contribution guidelines</a>.</li>
+          <li>Use the <a href="https://github.com/OpenNHP/research/blob/main/projects/PROPOSAL_TEMPLATE.md">research proposal template</a> to propose a topic, or open a <a href="https://github.com/OpenNHP/research/issues">GitHub issue</a> to express interest in an existing project.</li>
+          <li>Collaborate on the methodology, experiments, review, and manuscripts. Record public publications and associated artifacts in the research repository after release.</li>
+          </ol>
+          <p>We welcome independent assessments, negative findings, counterexamples, and comparisons with alternative approaches. Research conclusions must be driven by evidence, with responsible disclosure, fair authorship, and appropriate conflict-of-interest disclosures.</p>
+          <p>The ARWG is launching its formation phase. The charter and governance are open for community review; formal appointments, membership, and project approvals follow the applicable governance process. Participation is not employment or institutional endorsement, and researchers should secure any necessary permissions from their institutions or employers.</p>
+          <p><strong>We invite researchers worldwide to help shape the next chapter of Zero Trust security — through science, open collaboration, and reproducible results.</strong></p>
+        </div>
+        <div class="cta-section__actions" style="justify-content: flex-start; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+          <a class="btn btn--primary" href="https://github.com/OpenNHP/research">Explore the Research Repository</a>
+          <a class="btn btn--secondary" href="https://github.com/OpenNHP/research/issues">Submit a Research Proposal</a>
+        </div>
+        <div class="blog-footer">
+          <a class="blog-footer__back" href="/blog/">← Back to Blog</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>

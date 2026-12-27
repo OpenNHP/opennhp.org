@@ -5,41 +5,21 @@ nav_active: "research"
 ---
   <header class="page-header">
     <div class="container">
-      <span class="page-header__label">研究</span>
-      <h1 class="page-header__title">
-        学術<span class="text-gradient">研究</span>
+      <span class="page-header__label">オープンサイエンス · オープンソース</span>
+      <h1 class="page-header__title" style="margin-bottom: var(--spacing-sm);">
+        OpenNHP <span class="text-gradient">研究</span>
       </h1>
+      <p style="font-family: var(--font-heading); font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 600; color: var(--text-primary); margin-bottom: var(--spacing-md);">
+        ゼロトラストセキュリティの科学を前進させる
+      </p>
       <p class="page-header__desc">
-        ゼロトラストネットワーキングと暗号プロトコルの科学を推進する
-        査読済み研究および学術共同研究。
+        OpenNHP <strong class="hero__lead">学術研究ワーキンググループ（ARWG）</strong>は、学術界と産業界の研究者を結集し、オープンで独立した再現可能な研究を通じて、ゼロトラストセキュリティの科学的基盤を発展させます。
       </p>
     </div>
   </header>
 
   <!-- Main Content -->
   <main>
-    <!-- Academic Research Working Group -->
-    <section class="section" id="arwg" style="padding: var(--spacing-xl) 0;">
-      <div class="container container--narrow">
-        <div class="card" style="padding: var(--spacing-lg);">
-          <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-md);">
-            <span class="section-header__label">研究コミュニティ</span>
-            <h2 class="section-header__title">学術研究ワーキンググループ <span class="text-gradient">(ARWG)</span></h2>
-            <p class="section-header__desc section-header__desc--wide" style="margin: 0;">OpenNHP は学術研究ワーキンググループ（ARWG）の設立を進めています。学術界、産業界、独立研究者が厳密で独立した再現可能な研究を通じて、ゼロトラストセキュリティの発展を目指すオープンなコミュニティです。</p>
-          </div>
-          <p style="color: var(--text-secondary); margin-bottom: var(--spacing-md);">研究課題の策定、ガバナンス案のレビュー、暗号技術によるアクセス制御、耐量子セキュリティ、形式検証、実証的なセキュリティ研究への協力を歓迎します。</p>
-          <div class="cta-section__actions" style="justify-content: flex-start;">
-            <a href="https://github.com/OpenNHP/research" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-              OpenNHP の研究を見る
-            </a>
-            <a href="https://github.com/OpenNHP/research/issues" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
-              研究テーマを提案する
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Open Dataset -->
     <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
       <div class="container container--narrow">
@@ -87,11 +67,31 @@ nav_active: "research"
           <span class="section-header__label">出版物</span>
           <h2 class="section-header__title">発表済み研究</h2>
           <p class="section-header__desc section-header__desc--wide" style="margin: 0;">
-            NHPプロトコルの理論的および実践的基盤を構成する学術論文。
+            NHPプロトコルの理論的および実践的基盤を構成する論文と記事。
           </p>
         </div>
 
         <div class="papers">
+          <div class="paper">
+            <div class="paper__icon" style="background: rgba(0, 255, 157, 0.1);">🏛️</div>
+            <div class="paper__content">
+              <h3 class="paper__title"><a href="https://cloudsecurityalliance.org/blog/2026/02/19/why-zero-trust-needs-to-start-at-the-session-layer" target="_blank" rel="noopener noreferrer" class="paper__link">Why Zero Trust Needs to Start at the Session Layer</a></h3>
+              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
+                IDおよびアプリケーション層に焦点を当てたゼロトラスト実装は、ネットワークインフラストラクチャが
+                可視かつスキャン可能な状態である限り不十分であると論じています。
+                NHPによって実装されるセッション層の暗号ネゴシエーションは、
+                認証情報の交換が始まる前に攻撃対象領域を排除する欠けていたピースです。
+              </p>
+              <div class="paper__meta">
+                <span>Cloud Security Alliance</span>
+                <span>•</span>
+                <span>CSA Blog</span>
+                <span>•</span>
+                <span>2026年2月</span>
+              </div>
+            </div>
+          </div>
+
           <div class="paper">
             <div class="paper__icon">📄</div>
             <div class="paper__content">
@@ -179,77 +179,6 @@ nav_active: "research"
                 <span>Applied Sciences Journal</span>
                 <span>•</span>
                 <span>2024年6月</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Related Research -->
-    <section class="section" style="background: var(--bg-secondary);">
-      <div class="container container--narrow">
-        <div class="section-header" style="text-align: left;">
-          <span class="section-header__label">コンテキスト</span>
-          <h2 class="section-header__title">関連研究</h2>
-          <p class="section-header__desc" style="margin: 0;">
-            AI時代のセキュリティの脅威と解決策の理解に役立つ研究。
-          </p>
-        </div>
-
-        <div class="papers">
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(0, 255, 157, 0.1);">🏛️</div>
-            <div class="paper__content">
-              <h3 class="paper__title"><a href="https://cloudsecurityalliance.org/blog/2026/02/19/why-zero-trust-needs-to-start-at-the-session-layer" target="_blank" rel="noopener noreferrer" class="paper__link">Why Zero Trust Needs to Start at the Session Layer</a></h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                IDおよびアプリケーション層に焦点を当てたゼロトラスト実装は、ネットワークインフラストラクチャが
-                可視かつスキャン可能な状態である限り不十分であると論じています。
-                NHPによって実装されるセッション層の暗号ネゴシエーションは、
-                認証情報の交換が始まる前に攻撃対象領域を排除する欠けていたピースです。
-              </p>
-              <div class="paper__meta">
-                <span>Cloud Security Alliance</span>
-                <span>•</span>
-                <span>CSA Blog</span>
-                <span>•</span>
-                <span>2026年2月</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(124, 58, 237, 0.1);">🤖</div>
-            <div class="paper__content">
-              <h3 class="paper__title">From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code</h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                LLMが本番コードの実際の脆弱性を発見できることを実証し、
-                AI駆動のセキュリティ研究による新たな脅威を浮き彫りにしています。
-              </p>
-              <div class="paper__meta">
-                <span>Google Big Sleep Team</span>
-                <span>•</span>
-                <span>Google Project Zero</span>
-                <span>•</span>
-                <span>2024年10月</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(124, 58, 237, 0.1);">🔓</div>
-            <div class="paper__content">
-              <h3 class="paper__title">LLM Agents can Autonomously Exploit One-day Vulnerabilities</h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                LLMエージェントが人間の介入なしに既知の脆弱性を自律的に悪用でき、
-                攻撃のタイムラインを劇的に短縮することを示しています。
-              </p>
-              <div class="paper__meta">
-                <span>Richard Fang, Rohan Bindu, et al.</span>
-                <span>•</span>
-                <span>arXiv</span>
-                <span>•</span>
-                <span>2024年4月</span>
               </div>
             </div>
           </div>
@@ -360,7 +289,7 @@ nav_active: "research"
               </li>
             </ul>
 
-            <a href="mailto:support@opennhp.org" class="btn btn--primary">
+            <a href="mailto:research@opennhp.org" class="btn btn--primary">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               研究チームに連絡
             </a>
@@ -417,7 +346,7 @@ nav_active: "research"
             私たちの研究コミュニティに参加し、ネットワークセキュリティの未来を形作りましょう。
           </p>
           <div class="cta-section__actions">
-            <a href="mailto:support@opennhp.org" class="btn btn--primary btn--lg">
+            <a href="mailto:research@opennhp.org" class="btn btn--primary btn--lg">
               共同研究を提案する
             </a>
             <a href="https://github.com/OpenNHP/research/issues" class="btn btn--secondary btn--lg" target="_blank" rel="noopener noreferrer">

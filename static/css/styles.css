@@ -1391,3 +1391,30 @@ p {
   }
 }
 
+/* ============================================
+   Research Ecosystem Diagram
+   ============================================ */
+.eco { max-width: 900px; margin: var(--spacing-xl) auto 0; }
+.eco-svg { width: 100%; height: auto; display: block; }
+.eco-svg--tall { display: none; max-width: 400px; margin: 0 auto; }
+
+.eco-t { font-family: var(--font-heading); font-size: 23px; font-weight: 700; fill: var(--text-primary); }
+.eco-s { font-family: var(--font-body); font-size: 16px; fill: var(--text-secondary); }
+.eco-a { font-family: var(--font-body); font-size: 15px; fill: var(--text-secondary); }
+
+.eco-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem var(--spacing-md);
+  list-style: none;
+  margin: var(--spacing-lg) 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .eco-svg--wide { display: none; }
+  .eco-svg--tall { display: block; }
+}

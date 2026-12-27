@@ -5,41 +5,21 @@ nav_active: "research"
 ---
   <header class="page-header">
     <div class="container">
-      <span class="page-header__label">研究</span>
-      <h1 class="page-header__title">
-        學術<span class="text-gradient">研究</span>
+      <span class="page-header__label">開放科學 · 開源</span>
+      <h1 class="page-header__title" style="margin-bottom: var(--spacing-sm);">
+        OpenNHP <span class="text-gradient">研究</span>
       </h1>
+      <p style="font-family: var(--font-heading); font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 600; color: var(--text-primary); margin-bottom: var(--spacing-md);">
+        推動零信任安全的科學發展
+      </p>
       <p class="page-header__desc">
-        經同儕審查的研究及學術合作，推動零信任網路
-        與密碼學協定的科學發展。
+        OpenNHP <strong class="hero__lead">學術研究工作組（ARWG）</strong>匯聚學術界與產業界的研究人員，透過開放、獨立、可重現的研究，奠定零信任安全的科學基礎。
       </p>
     </div>
   </header>
 
   <!-- Main Content -->
   <main>
-    <!-- Academic Research Working Group -->
-    <section class="section" id="arwg" style="padding: var(--spacing-xl) 0;">
-      <div class="container container--narrow">
-        <div class="card" style="padding: var(--spacing-lg);">
-          <div class="section-header" style="text-align: left; margin-bottom: var(--spacing-md);">
-            <span class="section-header__label">研究社群</span>
-            <h2 class="section-header__title">學術研究工作組 <span class="text-gradient">(ARWG)</span></h2>
-            <p class="section-header__desc section-header__desc--wide" style="margin: 0;">OpenNHP 正在籌組學術研究工作組（ARWG），匯聚學術界、產業界及獨立研究人員，透過嚴謹、獨立且可重現的研究推動零信任安全的發展。</p>
-          </div>
-          <p style="color: var(--text-secondary); margin-bottom: var(--spacing-md);">歡迎共同制定研究議程、審閱擬議的治理機制，並圍繞密碼學存取控制、後量子安全、形式化驗證及實證安全研究展開合作。</p>
-          <div class="cta-section__actions" style="justify-content: flex-start;">
-            <a href="https://github.com/OpenNHP/research" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-              探索 OpenNHP 研究
-            </a>
-            <a href="https://github.com/OpenNHP/research/issues" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
-              提出研究主題
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Open Dataset -->
     <section class="section" id="open-dataset" style="background: var(--bg-secondary); padding: var(--spacing-xl) 0;">
       <div class="container container--narrow">
@@ -87,11 +67,30 @@ nav_active: "research"
           <span class="section-header__label">發表文獻</span>
           <h2 class="section-header__title">已發表的研究</h2>
           <p class="section-header__desc section-header__desc--wide" style="margin: 0;">
-            構成 NHP 協定理論與實務基礎的學術論文。
+            構成 NHP 協定理論與實務基礎的論文與文章。
           </p>
         </div>
 
         <div class="papers">
+          <div class="paper">
+            <div class="paper__icon" style="background: rgba(0, 255, 157, 0.1);">🏛️</div>
+            <div class="paper__content">
+              <h3 class="paper__title"><a href="https://cloudsecurityalliance.org/blog/2026/02/19/why-zero-trust-needs-to-start-at-the-session-layer" target="_blank" rel="noopener noreferrer" class="paper__link">Why Zero Trust Needs to Start at the Session Layer</a></h3>
+              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
+                論述專注於身份和應用層的零信任實作仍然不足，因為網路基礎設施依舊可見且可被掃描。
+                會話層密碼學協商——如 NHP 所實現的——是消除攻擊面的關鍵缺失環節，
+                在任何憑證交換開始之前即可生效。
+              </p>
+              <div class="paper__meta">
+                <span>Cloud Security Alliance</span>
+                <span>•</span>
+                <span>CSA Blog</span>
+                <span>•</span>
+                <span>2026 年 2 月</span>
+              </div>
+            </div>
+          </div>
+
           <div class="paper">
             <div class="paper__icon">📄</div>
             <div class="paper__content">
@@ -179,76 +178,6 @@ nav_active: "research"
                 <span>Applied Sciences Journal</span>
                 <span>•</span>
                 <span>2024 年 6 月</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Related Research -->
-    <section class="section" style="background: var(--bg-secondary);">
-      <div class="container container--narrow">
-        <div class="section-header" style="text-align: left;">
-          <span class="section-header__label">背景</span>
-          <h2 class="section-header__title">相關研究</h2>
-          <p class="section-header__desc" style="margin: 0;">
-            幫助我們理解 AI 時代安全威脅與解決方案的相關研究。
-          </p>
-        </div>
-
-        <div class="papers">
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(0, 255, 157, 0.1);">🏛️</div>
-            <div class="paper__content">
-              <h3 class="paper__title"><a href="https://cloudsecurityalliance.org/blog/2026/02/19/why-zero-trust-needs-to-start-at-the-session-layer" target="_blank" rel="noopener noreferrer" class="paper__link">Why Zero Trust Needs to Start at the Session Layer</a></h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                論述專注於身份和應用層的零信任實作仍然不足，因為網路基礎設施依舊可見且可被掃描。
-                會話層密碼學協商——如 NHP 所實現的——是消除攻擊面的關鍵缺失環節，
-                在任何憑證交換開始之前即可生效。
-              </p>
-              <div class="paper__meta">
-                <span>Cloud Security Alliance</span>
-                <span>•</span>
-                <span>CSA Blog</span>
-                <span>•</span>
-                <span>2026 年 2 月</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(124, 58, 237, 0.1);">🤖</div>
-            <div class="paper__content">
-              <h3 class="paper__title">From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code</h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                證明大型語言模型能夠在生產環境程式碼中發現真實漏洞，
-                凸顯 AI 驅動安全研究的新興威脅。
-              </p>
-              <div class="paper__meta">
-                <span>Google Big Sleep Team</span>
-                <span>•</span>
-                <span>Google Project Zero</span>
-                <span>•</span>
-                <span>2024 年 10 月</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="paper">
-            <div class="paper__icon" style="background: rgba(124, 58, 237, 0.1);">🔓</div>
-            <div class="paper__content">
-              <h3 class="paper__title">LLM Agents can Autonomously Exploit One-day Vulnerabilities</h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: var(--spacing-sm);">
-                展示 LLM 代理能夠在無需人工介入的情況下自主利用已知漏洞，
-                大幅縮短攻擊時程。
-              </p>
-              <div class="paper__meta">
-                <span>Richard Fang, Rohan Bindu, et al.</span>
-                <span>•</span>
-                <span>arXiv</span>
-                <span>•</span>
-                <span>2024 年 4 月</span>
               </div>
             </div>
           </div>
@@ -358,7 +287,7 @@ nav_active: "research"
               </li>
             </ul>
 
-            <a href="mailto:support@opennhp.org" class="btn btn--primary">
+            <a href="mailto:research@opennhp.org" class="btn btn--primary">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               聯繫研究團隊
             </a>
@@ -415,7 +344,7 @@ nav_active: "research"
             加入我們的研究社群，共同塑造網路安全的未來。
           </p>
           <div class="cta-section__actions">
-            <a href="mailto:support@opennhp.org" class="btn btn--primary btn--lg">
+            <a href="mailto:research@opennhp.org" class="btn btn--primary btn--lg">
               提議合作
             </a>
             <a href="https://github.com/OpenNHP/research/issues" class="btn btn--secondary btn--lg" target="_blank" rel="noopener noreferrer">

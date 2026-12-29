@@ -660,7 +660,7 @@ p {
 
 .features__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: var(--spacing-lg);
 }
 
@@ -800,7 +800,7 @@ p {
    ============================================ */
 .ecosystem {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   gap: var(--spacing-lg);
 }
 
@@ -1004,7 +1004,7 @@ p {
    ============================================ */
 .community-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: var(--spacing-lg);
 }
 
@@ -1330,7 +1330,8 @@ p {
   }
   
   .footer__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
     text-align: center;
   }
   
@@ -1370,6 +1371,14 @@ p {
   
   .hero__actions .btn {
     width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  /* Long German compounds are wider than the screen at heading size */
+  .section-header__title {
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 }
 

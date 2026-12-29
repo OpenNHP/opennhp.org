@@ -162,7 +162,7 @@ extra_css: |
           
           <div class="grid grid-2 gap-xl mt-xl">
             <!-- Time to Compromise Chart -->
-            <div class="card" style="padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(0, 0, 0, 0.3));">
+            <div class="card chart-card" style="padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(0, 0, 0, 0.3));">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg);">
                 <h3 style="display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; color: var(--text-primary); margin: 0;">
                   <span>⏱️</span> Time to Full Compromise
@@ -172,7 +172,7 @@ extra_css: |
                 </span>
               </div>
               
-              <div style="display: flex; align-items: flex-end; justify-content: space-around; height: 180px; gap: var(--spacing-sm);">
+              <div class="chart-bars" style="display: flex; align-items: flex-end; justify-content: space-around; height: 180px; gap: var(--spacing-sm);">
                 <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
                   <div style="width: 60px; height: 150px; background: linear-gradient(180deg, #ef4444, #dc2626); border-radius: 8px 8px 0 0; display: flex; align-items: flex-start; justify-content: center; padding-top: 0.75rem;">
                     <span style="color: white; font-weight: 700; font-size: 1rem;">7 min</span>
@@ -205,7 +205,7 @@ extra_css: |
             </div>
             
             <!-- New Vulnerabilities Chart -->
-            <div class="card" style="padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(0, 0, 0, 0.3));">
+            <div class="card chart-card" style="padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(0, 0, 0, 0.3));">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg);">
                 <h3 style="display: flex; align-items: center; gap: 0.5rem; font-size: 1rem; color: var(--text-primary); margin: 0;">
                   <span>⚠️</span> New Vulnerabilities
@@ -215,7 +215,7 @@ extra_css: |
                 </span>
               </div>
               
-              <div style="display: flex; align-items: flex-end; justify-content: space-around; height: 180px; gap: var(--spacing-sm);">
+              <div class="chart-bars" style="display: flex; align-items: flex-end; justify-content: space-around; height: 180px; gap: var(--spacing-sm);">
                 <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
                   <div style="width: 60px; height: 75px; background: linear-gradient(180deg, #3b82f6, #2563eb); border-radius: 8px 8px 0 0; display: flex; align-items: flex-start; justify-content: center; padding-top: 0.75rem;">
                     <span style="color: white; font-weight: 700; font-size: 1rem;">25K</span>
@@ -313,7 +313,7 @@ extra_css: |
           
           <div style="display: flex; flex-direction: column; gap: var(--spacing-md); margin-top: var(--spacing-lg);">
             <!-- Aug 2025 - Perplexity bypasses robots.txt -->
-            <div class="card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
+            <div class="card news-card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
               <div style="flex-shrink: 0; width: 56px; height: 56px; background: linear-gradient(135deg, #f97316, #ea580c); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
                 <span style="font-size: 1.75rem;">🤖</span>
               </div>
@@ -331,7 +331,7 @@ extra_css: |
             </div>
             
             <!-- Jun 2025 - Reddit sues Anthropic -->
-            <div class="card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
+            <div class="card news-card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
               <div style="flex-shrink: 0; width: 56px; height: 56px; border-radius: 12px; overflow: hidden; background: #ff4500;">
                 <img src="https://www.redditstatic.com/desktop2x/img/favicon/android-icon-192x192.png" alt="Reddit" style="width: 100%; height: 100%; object-fit: contain;">
               </div>
@@ -349,7 +349,7 @@ extra_css: |
             </div>
             
             <!-- Apr 2025 - OpenAI memorizes copyrighted content -->
-            <div class="card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
+            <div class="card news-card" style="display: flex; gap: var(--spacing-lg); align-items: flex-start; padding: var(--spacing-lg);">
               <div style="flex-shrink: 0; width: 56px; height: 56px; border-radius: 12px; background: #0a0; display: flex; align-items: center; justify-content: center;" aria-label="TechCrunch">
                 <span style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-size: 1.5rem; color: white; line-height: 1; letter-spacing: -0.03em;">TC</span>
               </div>
@@ -433,7 +433,7 @@ extra_css: |
             <h4 style="text-align: center; color: var(--text-secondary); margin-bottom: var(--spacing-md);">NHP Architecture and Workflow</h4>
             
             <!-- Core Components Description - Before Diagram -->
-            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-md); margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-md); border-bottom: 1px solid var(--border-subtle);">
+            <div class="arch-intro" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-md); margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-md); border-bottom: 1px solid var(--border-subtle);">
               <div style="text-align: center;">
                 <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                   <span style="font-size: 1.25rem;">👤</span>
@@ -466,15 +466,15 @@ extra_css: |
             <!-- Main Architecture Diagram (Compact) -->
             <div style="position: relative;">              
               <!-- Control Plane (Dashed border, gray color) -->
-              <div style="border: 2px dashed rgba(156, 163, 175, 0.5); border-radius: 16px; padding: var(--spacing-md); margin-bottom: var(--spacing-sm); position: relative; background: rgba(156, 163, 175, 0.03);">
+              <div class="arch-plane" style="border: 2px dashed rgba(156, 163, 175, 0.5); border-radius: 16px; padding: var(--spacing-md); margin-bottom: var(--spacing-sm); position: relative; background: rgba(156, 163, 175, 0.03);">
                 <!-- Control Plane Label -->
-                <div style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--bg-primary); padding: 0 0.75rem;">
+                <div class="arch-plane__label" style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--bg-primary); padding: 0 0.75rem;">
                   <span style="background: rgba(156, 163, 175, 0.2); color: #9ca3af; padding: 0.15rem 0.75rem; border-radius: 999px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Control Plane</span>
                 </div>
                 
                 <!-- NHP Service Components -->
-                <div style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-md); margin-top: var(--spacing-xs);">
-                  <div style="display: flex; gap: var(--spacing-md); justify-content: center; align-items: center;">
+                <div class="arch-control" style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-md); margin-top: var(--spacing-xs);">
+                  <div class="arch-control__row" style="display: flex; gap: var(--spacing-md); justify-content: center; align-items: center;">
                     <div class="nhp-comp-server" style="background: var(--bg-tertiary); border: 2px solid #a855f7; border-radius: 10px; padding: var(--spacing-sm); text-align: center; min-width: 100px;">
                       <div style="font-size: 1.5rem;">🛡️</div>
                       <div style="font-weight: 700; color: var(--text-primary); font-size: 0.8rem;">NHP-Server</div>
@@ -491,7 +491,7 @@ extra_css: |
               </div>
               
               <!-- Arrows between Control Plane and Data Plane - aligned with components below -->
-              <div style="display: flex; align-items: center; justify-content: center; gap: var(--spacing-xs); margin-bottom: var(--spacing-sm); margin-left: -90px;">
+              <div class="arch-arrows" style="display: flex; align-items: center; justify-content: center; gap: var(--spacing-xs); margin-bottom: var(--spacing-sm); margin-left: -90px;">
                 
                 <!-- Arrows above NHP-Agent (Requestor) - same width as Requestor box -->
                 <div style="min-width: 110px; display: flex; justify-content: center; gap: var(--spacing-sm);">
@@ -531,17 +531,17 @@ extra_css: |
               </div>
               
               <!-- Data Plane (Dashed border, gray color) -->
-              <div style="border: 2px dashed rgba(156, 163, 175, 0.5); border-radius: 16px; padding: var(--spacing-md); position: relative; background: rgba(156, 163, 175, 0.03);">
+              <div class="arch-plane" style="border: 2px dashed rgba(156, 163, 175, 0.5); border-radius: 16px; padding: var(--spacing-md); position: relative; background: rgba(156, 163, 175, 0.03);">
                 <!-- Data Plane Label -->
-                <div style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--bg-primary); padding: 0 0.75rem;">
+                <div class="arch-plane__label" style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--bg-primary); padding: 0 0.75rem;">
                   <span style="background: rgba(156, 163, 175, 0.2); color: #9ca3af; padding: 0.15rem 0.75rem; border-radius: 999px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Data Plane</span>
                 </div>
                 
                 <!-- Resource Requestor, Arrow, Resource Provider -->
-                <div style="display: flex; align-items: center; justify-content: center; gap: var(--spacing-xs); margin-top: var(--spacing-xs);">
+                <div class="arch-data" style="display: flex; align-items: center; justify-content: center; gap: var(--spacing-xs); margin-top: var(--spacing-xs);">
                   
                   <!-- Left: Resource Requestor -->
-                  <div style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-sm); min-width: 90px;">
+                  <div class="arch-party" style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-sm); min-width: 90px;">
                     <div style="text-align: center; margin-bottom: 0.25rem;">
                       <span style="font-size: 0.5rem; color: #64748b; font-weight: 600; text-transform: uppercase;">Resource Requestor</span>
                     </div>
@@ -553,7 +553,7 @@ extra_css: |
                   
                   <!-- Arrow 4: Data Flow - Green -->
                   <div class="nhp-arrow-4" style="display: flex; flex-direction: column; align-items: center;">
-                    <svg width="120" height="30">
+                    <svg width="120" height="30" viewBox="0 0 120 30">
                       <defs>
                         <marker id="arr4" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
                           <polygon points="0 0, 8 3, 0 6" fill="#00ff9d"/>
@@ -565,11 +565,11 @@ extra_css: |
                   </div>
                   
                   <!-- Right: Resource Provider (NHP-AC → Protected Resource) -->
-                  <div style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-sm);">
+                  <div class="arch-party" style="background: rgba(100, 116, 139, 0.08); border: 2px solid rgba(100, 116, 139, 0.3); border-radius: 12px; padding: var(--spacing-sm);">
                     <div style="text-align: center; margin-bottom: 0.25rem;">
                       <span style="font-size: 0.5rem; color: #64748b; font-weight: 600; text-transform: uppercase;">Resource Provider</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.25rem;">
+                    <div class="arch-provider" style="display: flex; align-items: center; gap: 0.25rem;">
                       <!-- NHP-AC first - Red border (default deny) -->
                       <div class="nhp-comp-ac" style="background: var(--bg-tertiary); border: 2px solid #ef4444; border-radius: 8px; padding: var(--spacing-xs); text-align: center;">
                         <div style="font-size: 1rem;">🚧</div>
@@ -592,7 +592,7 @@ extra_css: |
             </div>
             
             <!-- Flow Description - Compact, colors match arrows -->
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-sm); margin-top: var(--spacing-md);">
+            <div class="arch-steps" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-sm); margin-top: var(--spacing-md);">
               <div class="nhp-box-1" style="text-align: center; padding: var(--spacing-sm); background: rgba(59, 130, 246, 0.1); border-radius: 8px; border: 2px solid #3b82f6;">
                 <div style="background: #3b82f6; color: white; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; margin: 0 auto 0.25rem; font-size: 0.85rem;">1</div>
                 <div style="font-weight: 700; color: #3b82f6; font-size: 0.8rem;">Knock</div>
@@ -631,7 +631,7 @@ extra_css: |
           
           <!-- OSI Layer Diagram -->
           <div class="card" style="padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(0, 255, 157, 0.05), rgba(124, 58, 237, 0.05));">
-            <div style="display: flex; flex-direction: column; gap: 0;">
+            <div class="osi" style="display: flex; flex-direction: column; gap: 0;">
               
               <!-- Layer 7 -->
               <div style="display: flex; border: 1px solid var(--border-subtle); border-bottom: none;">

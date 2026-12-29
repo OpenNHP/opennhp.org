@@ -908,6 +908,9 @@ p {
 
 .paper__content {
   flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .paper__title {
@@ -1353,6 +1356,11 @@ p {
     flex-direction: column;
   }
   
+  .paper__meta {
+    flex-wrap: wrap;
+    row-gap: 0.25rem;
+  }
+  
   .spec-row {
     flex-direction: column;
     gap: var(--spacing-xs);
@@ -1376,9 +1384,12 @@ p {
 
 @media (max-width: 360px) {
   /* Long German compounds are wider than the screen at heading size */
-  .section-header__title {
-    hyphens: auto;
+  .page-header__title, .section-header__title, .cta-section__title {
     overflow-wrap: break-word;
+  }
+  
+  .page-header__title:lang(de), .section-header__title:lang(de), .cta-section__title:lang(de) {
+    hyphens: auto;
   }
 }
 
@@ -1425,7 +1436,7 @@ p {
 
 @media (max-width: 768px) {
   .grid-2, .grid-3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1490,4 +1501,60 @@ p {
 @media (max-width: 480px) {
   .demo-integration { flex-direction: column; align-items: stretch; gap: var(--spacing-sm); }
   .demo-cta-btn { max-width: 100%; overflow-wrap: anywhere; }
+}
+
+/* ============================================
+   Vision Page: Bar Charts and News Cards
+   ============================================ */
+.chart-bars > div { flex: 0 1 60px; min-width: 0; }
+.chart-bars > div > div { max-width: 100%; }
+
+/* Shrink the inline spacing so the content fits on a phone */
+@media (max-width: 480px) {
+  .chart-bars { --spacing-sm: 0.5rem; }
+  .chart-card > div:first-child > span { white-space: nowrap; }
+  .news-card { --spacing-lg: 1rem; }
+  .news-card > div { min-width: 0; overflow-wrap: break-word; }
+}
+
+@media (max-width: 359px) {
+  .chart-card > div:first-child { flex-wrap: wrap; gap: 0.5rem; }
+}
+
+/* Architecture and OSI diagrams on phones. The desktop layout is inline in
+   the page, hence !important. The arrow and data rows share the same three
+   columns so arrows 1-3 stay above the agent and the AC. */
+@media (max-width: 680px) {
+  .arch-intro { grid-template-columns: minmax(0, 1fr) !important; }
+  .arch-steps { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  
+  .arch-plane { padding: var(--spacing-sm) var(--spacing-xs) var(--spacing-xs) !important; }
+  .arch-plane__label { white-space: nowrap; }
+  .arch-control { padding: var(--spacing-xs) !important; }
+  .arch-control__row { gap: var(--spacing-xs) !important; }
+  .arch-control__row > div { min-width: 0 !important; overflow-wrap: anywhere; }
+  .arch-control__row > div:not(:nth-child(2)) { flex: 1; padding: var(--spacing-xs) !important; }
+  
+  .arch-arrows, .arch-data {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.6fr) minmax(0, 1fr);
+    gap: 0.25rem !important;
+  }
+  .arch-arrows { margin-left: 0 !important; padding: 0 var(--spacing-xs); }
+  .arch-arrows > div { width: auto !important; min-width: 0 !important; padding: 0 !important; justify-content: center !important; gap: 0.25rem !important; }
+  .arch-arrows span, .nhp-arrow-4 span { font-size: 0.55rem !important; text-align: center; }
+  .arch-arrows span { white-space: nowrap; }
+  .arch-party { min-width: 0 !important; padding: var(--spacing-xs) 0.25rem !important; }
+  .arch-provider { flex-direction: column; }
+  .arch-provider > svg { transform: rotate(90deg); margin: 3px 0; }
+  .nhp-arrow-4 svg { width: 100%; height: auto; }
+  .nhp-arrow-4 line { stroke-width: 6; }
+  
+  .osi > div > div { padding: 0.75rem 0.5rem !important; min-width: 0; }
+  .osi > div > div:first-child { width: 44px !important; flex: none; }
+  .osi > div > div:last-child { width: 36% !important; flex: none !important; }
+}
+
+@media (max-width: 480px) {
+  .chart-card, .card:has(> .osi), .card:has(> .arch-intro) { --spacing-xl: 1rem; }
 }

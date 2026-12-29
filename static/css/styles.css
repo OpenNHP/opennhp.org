@@ -1456,3 +1456,38 @@ p {
   .eco-svg--wide { display: none; }
   .eco-svg--tall { display: block; }
 }
+
+/* ============================================
+   Demo Page: NHP Protection Diagram
+   ============================================ */
+.nhp-flow { display: flex; align-items: center; gap: var(--spacing-lg); }
+.nhp-flow__users { display: flex; flex-direction: column; gap: var(--spacing-xl); min-width: 150px; }
+.nhp-flow__user { display: flex; align-items: center; gap: var(--spacing-sm); }
+.nhp-flow__links { flex: 1; display: flex; flex-direction: column; gap: var(--spacing-xl); }
+.nhp-flow__link { display: flex; flex-direction: column; align-items: center; }
+.nhp-flow__target { display: flex; align-items: center; gap: var(--spacing-md); }
+.nhp-flow__arrow { width: 100%; display: flex; align-items: center; }
+.nhp-flow__arrow--server { width: 60px; }
+
+/* Phones: users side by side on top, each with its arrow pointing down to
+   the shield, then the server */
+@media (max-width: 768px) {
+  .nhp-flow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-sm);
+    text-align: center;
+  }
+  .nhp-flow__users, .nhp-flow__links { display: contents; }
+  .nhp-flow__user { flex-direction: column; align-self: start; gap: var(--spacing-xs); }
+  .nhp-flow__link { align-self: stretch; justify-content: space-between; }
+  .nhp-flow__target { grid-column: 1 / -1; flex-direction: column; gap: 0; }
+  .nhp-flow__arrow { width: 48px; height: 16px; margin: 20px 0; transform: rotate(90deg); }
+}
+
+.demo-integration { display: flex; align-items: flex-start; gap: var(--spacing-lg); }
+
+@media (max-width: 480px) {
+  .demo-integration { flex-direction: column; align-items: stretch; gap: var(--spacing-sm); }
+  .demo-cta-btn { max-width: 100%; overflow-wrap: anywhere; }
+}

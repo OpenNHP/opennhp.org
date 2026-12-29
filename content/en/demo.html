@@ -163,12 +163,12 @@ extra_css: |
         
         <!-- NHP Protection Diagram -->
         <div class="card" style="padding: var(--spacing-xl); margin-bottom: var(--spacing-xl); background: linear-gradient(135deg, rgba(0, 255, 157, 0.03), rgba(124, 58, 237, 0.03));">
-          <div style="display: flex; align-items: center; gap: var(--spacing-lg);">
+          <div class="nhp-flow">
             
             <!-- Left: Two Users stacked -->
-            <div style="display: flex; flex-direction: column; gap: var(--spacing-xl); min-width: 150px;">
+            <div class="nhp-flow__users">
               <!-- Unauthorized User (top) -->
-              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+              <div class="nhp-flow__user">
                 <div style="position: relative;">
                   <div style="width: 50px; height: 50px; background: var(--bg-tertiary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; border: 2px solid #ef4444;">🎭</div>
                   <div style="position: absolute; bottom: -3px; right: -3px; background: #ef4444; color: white; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700;">✗</div>
@@ -180,7 +180,7 @@ extra_css: |
               </div>
               
               <!-- Authorized User (bottom) -->
-              <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+              <div class="nhp-flow__user">
                 <div style="position: relative;">
                   <div style="width: 50px; height: 50px; background: var(--bg-tertiary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; border: 2px solid #22c55e;">👤</div>
                   <div style="position: absolute; bottom: -3px; right: -3px; background: #22c55e; color: white; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700;">✓</div>
@@ -193,20 +193,20 @@ extra_css: |
             </div>
             
             <!-- Center: Two Arrows stacked -->
-            <div style="flex: 1; display: flex; flex-direction: column; gap: var(--spacing-xl);">
+            <div class="nhp-flow__links">
               <!-- Blocked Arrow (top) -->
-              <div style="display: flex; flex-direction: column; align-items: center;">
+              <div class="nhp-flow__link">
                 <span style="background: rgba(239, 68, 68, 0.2); color: #ef4444; padding: 0.2rem 0.75rem; border-radius: 6px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.4rem;">Invisible & Blocked</span>
-                <div style="width: 100%; display: flex; align-items: center;">
+                <div class="nhp-flow__arrow">
                   <div style="flex: 1; height: 2px; background: repeating-linear-gradient(90deg, #ef4444 0, #ef4444 8px, transparent 8px, transparent 12px);"></div>
                   <span style="font-size: 1.2rem; color: #ef4444; margin-left: 4px;">⊘</span>
                 </div>
               </div>
               
               <!-- Allowed Arrow (bottom) -->
-              <div style="display: flex; flex-direction: column; align-items: center;">
+              <div class="nhp-flow__link">
                 <span style="background: rgba(34, 197, 94, 0.2); color: #22c55e; padding: 0.2rem 0.75rem; border-radius: 6px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.4rem;">Visible & Allowed</span>
-                <svg width="100%" height="16">
+                <svg class="nhp-flow__arrow" width="100%" height="16">
                   <defs><marker id="arrG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#22c55e"/></marker></defs>
                   <line x1="0" y1="8" x2="95%" y2="8" stroke="#22c55e" stroke-width="2" marker-end="url(#arrG)"/>
                 </svg>
@@ -214,7 +214,7 @@ extra_css: |
             </div>
             
             <!-- Right: NHP + Arrow + Server -->
-            <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+            <div class="nhp-flow__target">
               <!-- NHP Shield -->
               <div style="text-align: center;">
                 <div style="font-size: 3rem;">🛡️</div>
@@ -223,7 +223,7 @@ extra_css: |
               </div>
               
               <!-- Arrow to Server -->
-              <div style="width: 60px; display: flex; align-items: center;">
+              <div class="nhp-flow__arrow nhp-flow__arrow--server">
                 <svg width="100%" height="16">
                   <defs><marker id="arrP" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#a855f7"/></marker></defs>
                   <line x1="0" y1="8" x2="80%" y2="8" stroke="#a855f7" stroke-width="2" marker-end="url(#arrP)"/>
@@ -678,7 +678,7 @@ extra_css: |
         
         <!-- Login Portal Integration -->
         <div class="card" style="padding: var(--spacing-xl); margin-bottom: var(--spacing-lg);">
-          <div style="display: flex; align-items: flex-start; gap: var(--spacing-lg);">
+          <div class="demo-integration">
             <div style="font-size: 3rem;">🔐</div>
             <div style="flex: 1;">
               <h3 style="margin-bottom: var(--spacing-sm); color: var(--text-primary);">Login Portal Integration (Web Backend)</h3>
@@ -719,7 +719,7 @@ extra_css: |
         
         <!-- Client App Integration -->
         <div class="card" style="padding: var(--spacing-xl); margin-bottom: var(--spacing-lg);">
-          <div style="display: flex; align-items: flex-start; gap: var(--spacing-lg);">
+          <div class="demo-integration">
             <div style="font-size: 3rem;">🖥️</div>
             <div style="flex: 1;">
               <h3 style="margin-bottom: var(--spacing-sm); color: var(--text-primary);">Client App Integration (Desktop & Mobile)</h3>
@@ -760,7 +760,7 @@ extra_css: |
         
         <!-- Web App Integration -->
         <div class="card" style="padding: var(--spacing-xl);">
-          <div style="display: flex; align-items: flex-start; gap: var(--spacing-lg);">
+          <div class="demo-integration">
             <div style="font-size: 3rem;">🌐</div>
             <div style="flex: 1;">
               <h3 style="margin-bottom: var(--spacing-sm); color: var(--text-primary);">Web App Integration (JavaScript SDK)</h3>

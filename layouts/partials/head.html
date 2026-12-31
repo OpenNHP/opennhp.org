@@ -3,11 +3,33 @@
 
 <!-- Language preference: redirect to the user's stored choice, or on first
      visit detect from navigator.languages. Runs inline before render so the
-     flash of the wrong language is minimized. Silent on storage failures. -->
+     flash of the wrong language is minimized. Silent on storage failures.
+     The redirect would hide the visitor's real source (e.g. a search engine)
+     from Google Analytics, so it is carried over to the page they land on. -->
 <script>
 (function () {
   var SUPPORTED = ['en', 'zh-cn', 'zh-tw', 'ja', 'de', 'fr', 'es'];
   var KEY = 'opennhp_lang';
+  var REF_KEY = 'opennhp_referrer';
+  // Landing after a redirect: queue the original referrer for the GA tag below.
+  function restoreReferrer() {
+    try {
+      var ref = sessionStorage.getItem(REF_KEY);
+      if (!ref) return;
+      sessionStorage.removeItem(REF_KEY);
+      window.dataLayer = window.dataLayer || [];
+      (function () { window.dataLayer.push(arguments); })('set', 'page_referrer', ref);
+    } catch (e) {}
+  }
+  function redirectTo(lang) {
+    // Don't count the page being left; the landing page is counted instead.
+    window['ga-disable-' + {{ site.Config.Services.GoogleAnalytics.ID }}] = true;
+    try {
+      var ref = document.referrer;
+      if (ref && ref.indexOf(location.origin + '/') !== 0) sessionStorage.setItem(REF_KEY, ref);
+    } catch (e) {}
+    location.replace(urlFor(lang));
+  }
   function currentLang() {
     var m = location.pathname.match(/^\/(en|zh-cn|zh-tw|ja|de|fr|es)(\/|$)/);
     return m ? m[1] : 'en';
@@ -35,18 +57,19 @@
     var path = lang === 'en' ? stripped : '/' + lang + stripped;
     return path + location.search + location.hash;
   }
+  restoreReferrer();
   try {
     var current = currentLang();
     var stored = null;
     try { stored = localStorage.getItem(KEY); } catch (e) {}
     if (stored && SUPPORTED.indexOf(stored) !== -1) {
-      if (stored !== current) location.replace(urlFor(stored));
+      if (stored !== current) redirectTo(stored);
       return;
     }
     var detected = detectLang();
     if (detected && detected !== current) {
       try { localStorage.setItem(KEY, detected); } catch (e) {}
-      location.replace(urlFor(detected));
+      redirectTo(detected);
     }
   } catch (e) { /* fail-safe: render as-is */ }
 })();

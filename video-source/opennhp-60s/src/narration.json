@@ -1,0 +1,31 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "-4%",
+  "scenes": [
+    { "start": 2.6, "lines": [
+      "AI attackers don't sleep.",
+      "They find weaknesses and strike at machine speed.",
+      "And the pressure is rising:",
+      "newly published vulnerabilities are running at / more than four times last year's level."
+    ] },
+    { "start": 16.4, "lines": [
+      "In The Three-Body Problem novels, / the universe is a dark forest.",
+      "To survive, you must not be exposed.",
+      "Cyberspace is now the same."
+    ] },
+    { "start": 27.3, "lines": [
+      "OpenNHP makes your servers invisible, / with open source cryptography.",
+      "No proof of identity, no response.",
+      "Specified by the Cloud Security Alliance.",
+      "Challenged at IETF hackathons.",
+      "Over six million attack packets blocked / in our live demo."
+    ] },
+    { "start": 44.4, "lines": [
+      "Open Source.",
+      "Open Data.",
+      "Open Science.",
+      "Join our global non-profit community / and research working group.",
+      "Let's build a better digital home for humanity."
+    ] }
+  ]
+}

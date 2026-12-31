@@ -1,0 +1,19 @@
+{
+  "name": "opennhp-60s",
+  "private": true,
+  "version": "1.0.0",
+  "description": "OpenNHP 60-second homepage film. Frame-driven canvas animation rendered with Node and ffmpeg.",
+  "type": "module",
+  "scripts": {
+    "stills": "node render.js stills",
+    "render": "node render.js all",
+    "audio": "node render.js audio",
+    "web": "node render.js web"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/outfit": "^5.1.0",
+    "@napi-rs/canvas": "^0.1.65",
+    "ffmpeg-static": "^5.2.0"
+  }
+}

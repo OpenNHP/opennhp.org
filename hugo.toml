@@ -52,6 +52,10 @@ defaultContentLanguageInSubdir = false
     [markup.goldmark.renderer]
       unsafe = true
 
+# Google Analytics 4. Only added to production builds (see partials/head.html).
+[services.googleAnalytics]
+  id = 'G-2ETZWE1MHW'
+
 [taxonomies]
 
 [outputs]

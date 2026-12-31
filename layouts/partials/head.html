@@ -52,6 +52,9 @@
 })();
 </script>
 
+{{- /* Google Analytics: production only, so local previews are not counted. */ -}}
+{{ if hugo.IsProduction }}{{ partial "google_analytics.html" . }}{{ end }}
+
 <meta name="description" content="{{ .Params.description | default .Site.Title }}">
 
 {{ with .Params.keywords }}

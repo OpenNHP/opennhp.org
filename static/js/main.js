@@ -381,7 +381,10 @@ document.querySelectorAll('a[data-video-overlay]').forEach(link => {
       dialog.append(close, video);
       // The dialog itself is only hit outside the video and button, i.e. on the backdrop
       dialog.addEventListener('click', (ev) => { if (ev.target === dialog) dialog.close(); });
-      dialog.addEventListener('close', () => video.pause());
+      // Not the 'close' event: browsers hold it until the next frame is drawn, so in a
+      // hidden window the sound would carry on after the overlay is gone
+      new MutationObserver(() => { if (!dialog.open) video.pause(); })
+        .observe(dialog, { attributes: true, attributeFilter: ['open'] });
       document.body.appendChild(dialog);
     }
 

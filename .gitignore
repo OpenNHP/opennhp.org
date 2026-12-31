@@ -6,3 +6,7 @@ resources/_gen/
 .claude/
 .hintrc
 .DS_Store
+
+# Video source projects: dependencies and rendered output
+video-source/*/node_modules/
+video-source/*/out/

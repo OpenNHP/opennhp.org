@@ -507,6 +507,7 @@ p {
 
 .hero__credentials {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: var(--spacing-xs);
   font-size: 0.875rem;
@@ -523,6 +524,57 @@ p {
 
 .hero__credentials a:hover {
   color: var(--accent-tertiary);
+}
+
+/* Overlay player, opened by links with data-video-overlay (main.js) */
+.video-overlay {
+  /* As wide as fits, keeping 16:9 and room for the close button above */
+  width: min(92vw, 1280px, calc((100vh - 8rem) * 16 / 9));
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+}
+
+.video-overlay::backdrop {
+  background: rgba(4, 6, 10, 0.88);
+}
+
+.video-overlay video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  background: #0a0e17;
+  box-shadow: var(--shadow-lg);
+}
+
+.video-overlay__close {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text-primary);
+  background: rgba(19, 26, 43, 0.9);
+  border: 1px solid var(--border-accent);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.video-overlay__close:hover,
+.video-overlay__close:focus-visible {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+html:has(.video-overlay[open]) {
+  overflow: hidden;
 }
 
 .hero__actions {

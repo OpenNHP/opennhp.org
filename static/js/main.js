@@ -350,6 +350,48 @@ async function fetchGitHubStars() {
 fetchGitHubStars();
 
 // ============================================
+// Video Overlay
+// ============================================
+// Without JavaScript, or with Ctrl/Cmd/Shift-click, these stay ordinary links to the file.
+document.querySelectorAll('a[data-video-overlay]').forEach(link => {
+  if (typeof HTMLDialogElement === 'undefined') return;
+  let dialog, video;
+
+  link.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+
+    if (!dialog) {
+      dialog = document.createElement('dialog');
+      dialog.className = 'video-overlay';
+      dialog.setAttribute('aria-label', link.textContent.trim());
+
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'video-overlay__close';
+      close.setAttribute('aria-label', link.dataset.closeLabel || 'Close');
+      close.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+      close.addEventListener('click', () => dialog.close());
+
+      video = document.createElement('video');
+      video.controls = true;
+      video.playsInline = true;
+      video.src = link.href;
+
+      dialog.append(close, video);
+      // The dialog itself is only hit outside the video and button, i.e. on the backdrop
+      dialog.addEventListener('click', (ev) => { if (ev.target === dialog) dialog.close(); });
+      dialog.addEventListener('close', () => video.pause());
+      document.body.appendChild(dialog);
+    }
+
+    dialog.showModal();
+    video.currentTime = 0;
+    video.play().catch(() => {});
+  });
+});
+
+// ============================================
 // Console Easter Egg
 // ============================================
 console.log(`

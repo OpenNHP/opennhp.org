@@ -25,7 +25,8 @@ This writes to `out/`:
 `npm run web` then writes `out/opennhp-60s-web.mp4`, a copy of about 8 MB for the website.
 To publish it, copy it over `video/opennhp-60s.mp4` at the root of this repository.
 
-`out/` is not committed. Keep this folder out of `video/`: Hugo publishes everything there.
+`out/` is not committed. `final/` holds a backup of the finished `captions.vtt` and `poster.jpg`;
+copy them again after a render that changes them. Keep this folder out of `video/`: Hugo publishes everything there.
 
 `npm run stills` writes one PNG per scene to `out/stills/`.
 `node render.js still 36.5 frame.png` writes any single frame.
